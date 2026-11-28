@@ -1,3 +1,5 @@
+[![Quantum Invariant CI](https://github.com)](https://github.com)
+
 # Symplectic Pauli-Path 127Q Solver & Blind QPU Mitigation Suite
 
 **Author:** Amr Torky  
