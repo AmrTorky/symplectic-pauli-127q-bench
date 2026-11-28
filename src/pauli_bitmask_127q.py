@@ -55,7 +55,6 @@ def propagate_pauli_bitmask(
     active = dict(init_terms)
 
     for _ in range(steps):
-        # 1. Backward R_X^\dagger(theta_h) layer across active qubits
         qubits_in_use = set()
         for zm, xm in active:
             union = zm | xm
@@ -73,13 +72,11 @@ def propagate_pauli_bitmask(
                 zb = (zm >> q) & 1
                 xb = (xm >> q) & 1
                 if zb == 1 and xb == 0:
-                    # Z -> cos(th) Z - sin(th) Y
                     if abs(coeff * c) >= cutoff:
                         nxt[(zm, xm)] = nxt.get((zm, xm), 0.0) + coeff * c
                     if abs(coeff * s) >= cutoff:
                         nxt[(zm, xm | bit)] = nxt.get((zm, xm | bit), 0.0) - coeff * s
                 elif zb == 1 and xb == 1:
-                    # Y -> cos(th) Y + sin(th) Z
                     if abs(coeff * c) >= cutoff:
                         nxt[(zm, xm)] = nxt.get((zm, xm), 0.0) + coeff * c
                     if abs(coeff * s) >= cutoff:
@@ -88,7 +85,6 @@ def propagate_pauli_bitmask(
                     nxt[(zm, xm)] = nxt.get((zm, xm), 0.0) + coeff
             active = {k: v for k, v in nxt.items() if abs(v) >= cutoff}
 
-        # 2. Backward U_ZZ^\dagger(-pi/2) Clifford conjugation across all edges
         for u, v in edges:
             bu, bv = 1 << u, 1 << v
             pair_mask = bu | bv
@@ -110,5 +106,4 @@ def propagate_pauli_bitmask(
             sorted_items = sorted(active.items(), key=lambda item: abs(item[1]), reverse=True)[:max_terms]
             active = dict(sorted_items)
 
-    # Evaluate <0^N | O | 0^N>: sum coefficients where x_mask == 0
     return sum(coeff for (zm, xm), coeff in active.items() if xm == 0)
