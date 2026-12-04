@@ -1,0 +1,146 @@
+{
+  "receipt_type": "SHA256_VERIFICATION_RECEIPT",
+  "sha256": "04f40657d10d2fe76dbbf9ec4185247fd3077f6bf3ad0f6d5b88adf894b9ce40",
+  "report": {
+    "protocol": "Protocol A Symplectic Verification",
+    "degree_2_bridge_node": "Q_62",
+    "neighbor_degree_3_nodes": [
+      "Q_61",
+      "Q_63"
+    ],
+    "clifford_drive_angle_rad": 1.570796327,
+    "tolerance": 1e-06,
+    "total_records_checked": 14,
+    "positive_covariance_records": 6,
+    "degree_2_bridge_invariant_passed": true,
+    "bridge_violations": [],
+    "records": [
+      {
+        "angle_label": "pi/8",
+        "step": 1,
+        "z62": 0.92388,
+        "z63": 0.92388,
+        "z62_z63": 0.853553,
+        "product_z62_z63": 0.853554,
+        "cov_z62_z63": -1e-06
+      },
+      {
+        "angle_label": "pi/8",
+        "step": 2,
+        "z62": 0.978553,
+        "z63": 0.853553,
+        "z62_z63": 0.853553,
+        "product_z62_z63": 0.835247,
+        "cov_z62_z63": 0.018306
+      },
+      {
+        "angle_label": "pi/8",
+        "step": 20,
+        "z62": 0.916639,
+        "z63": 0.850956,
+        "z62_z63": 0.821892,
+        "product_z62_z63": 0.780019,
+        "cov_z62_z63": 0.041873
+      },
+      {
+        "angle_label": "pi/8",
+        "step": 60,
+        "z62": 0.682897,
+        "z63": 0.73633,
+        "z62_z63": 0.732428,
+        "product_z62_z63": 0.502838,
+        "cov_z62_z63": 0.22959
+      },
+      {
+        "angle_label": "pi/4",
+        "step": 1,
+        "z62": 0.707107,
+        "z63": 0.707107,
+        "z62_z63": 0.5,
+        "product_z62_z63": 0.5,
+        "cov_z62_z63": -0.0
+      },
+      {
+        "angle_label": "pi/4",
+        "step": 2,
+        "z62": 0.75,
+        "z63": 0.5,
+        "z62_z63": 0.5,
+        "product_z62_z63": 0.375,
+        "cov_z62_z63": 0.125
+      },
+      {
+        "angle_label": "pi/4",
+        "step": 20,
+        "z62": 0.257958,
+        "z63": 0.22702,
+        "z62_z63": 0.219088,
+        "product_z62_z63": 0.058562,
+        "cov_z62_z63": 0.160526
+      },
+      {
+        "angle_label": "pi/4",
+        "step": 60,
+        "z62": 0.030673,
+        "z63": 0.024456,
+        "z62_z63": 0.053516,
+        "product_z62_z63": 0.00075,
+        "cov_z62_z63": 0.052766
+      },
+      {
+        "angle_label": "3pi/8",
+        "step": 1,
+        "z62": 0.382683,
+        "z63": 0.382683,
+        "z62_z63": 0.146447,
+        "product_z62_z63": 0.146446,
+        "cov_z62_z63": 1e-06
+      },
+      {
+        "angle_label": "3pi/8",
+        "step": 20,
+        "z62": 0.0,
+        "z63": 0.0,
+        "z62_z63": 0.0,
+        "product_z62_z63": 0.0,
+        "cov_z62_z63": 0.0
+      },
+      {
+        "angle_label": "3pi/8",
+        "step": 60,
+        "z62": 0.0,
+        "z63": 0.0,
+        "z62_z63": 0.0,
+        "product_z62_z63": 0.0,
+        "cov_z62_z63": 0.0
+      },
+      {
+        "angle_label": "pi/2",
+        "step": 1,
+        "z62": 0.0,
+        "z63": 0.0,
+        "z62_z63": 0.0,
+        "product_z62_z63": 0.0,
+        "cov_z62_z63": 0.0
+      },
+      {
+        "angle_label": "pi/2",
+        "step": 20,
+        "z62": 0.0,
+        "z63": 0.0,
+        "z62_z63": 0.0,
+        "product_z62_z63": 0.0,
+        "cov_z62_z63": 0.0
+      },
+      {
+        "angle_label": "pi/2",
+        "step": 60,
+        "z62": 0.0,
+        "z63": 0.0,
+        "z62_z63": 0.0,
+        "product_z62_z63": 0.0,
+        "cov_z62_z63": 0.0
+      }
+    ]
+  }
+}
